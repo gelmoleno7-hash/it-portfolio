@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gel Niño L. Moleño | IT Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-slate-950/90 backdrop-blur border-b border-slate-800">
+    <nav class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="#home" class="text-lg font-bold tracking-tight text-sky-400">GM.dev</a>
+      <button id="menu-btn" class="md:hidden text-slate-300 focus:outline-none" aria-label="Toggle Menu" aria-controls="mobile-menu" aria-expanded="false">
+        ☰
+      </button>
+      <ul id="nav-links" class="hidden md:flex space-x-6 text-sm font-medium text-slate-300">
+        <li><a href="#home" class="hover:text-sky-400 transition">Home</a></li>
+        <li><a href="#projects" class="hover:text-sky-400 transition">Projects</a></li>
+        <li><a href="#skills" class="hover:text-sky-400 transition">Skills</a></li>
+        <li><a href="#credentials" class="hover:text-sky-400 transition">Credentials</a></li>
+        <li><a href="#contact" class="hover:text-sky-400 transition">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2 text-sm text-slate-300 border-t border-slate-800">
+      <a href="#home" class="block py-1 hover:text-sky-400">Home</a>
+      <a href="#projects" class="block py-1 hover:text-sky-400">Projects</a>
+      <a href="#skills" class="block py-1 hover:text-sky-400">Skills</a>
+      <a href="#credentials" class="block py-1 hover:text-sky-400">Credentials</a>
+      <a href="#contact" class="block py-1 hover:text-sky-400">Contact</a>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section id="home" class="max-w-5xl mx-auto px-4 py-20 md:py-28">
+    <p class="text-sky-400 font-medium text-sm uppercase tracking-wider mb-2">Hello, I am</p>
+    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-4">
+      Gel Niño L. Moleño
+    </h1>
+    <h2 class="text-xl md:text-2xl font-semibold text-slate-300 mb-6">
+      Aspiring Full-Stack Web &amp; Mobile Application Developer | UI/UX Designer
+    </h2>
+    <p class="max-w-2xl text-slate-400 leading-relaxed mb-8">
+      Bachelor of Science in Information Technology (BSIT) student passionate about building practical web systems, 
+      mobile emergency response solutions, and intuitive user interfaces using modern web technologies, Jetpack Compose, and Figma.
+    </p>
+    <div class="flex flex-wrap gap-3">
+      <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer"
+         class="px-5 py-2.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition">
+        GitHub
+      </a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer"
+         class="px-5 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-medium text-sm border border-slate-700 transition">
+        LinkedIn
+      </a>
+      <a href="resume.pdf" target="_blank" rel="noopener noreferrer"
+         class="px-5 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-medium text-sm border border-slate-700 transition">
+        Download Resume
+      </a>
+    </div>
+  </section>
+
+  <!-- 2. Projects Section (4 Projects) -->
+  <section id="projects" class="max-w-5xl mx-auto px-4 py-16 border-t border-slate-800">
+    <h2 class="text-3xl font-bold text-white mb-2">Featured Projects</h2>
+    <p class="text-slate-400 mb-10">Selected academic systems, software builds, and UI/UX prototypes.</p>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Project 1 -->
+      <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Capstone / Mobile &amp; Web System</span>
+          <h3 class="text-xl font-bold text-white mt-1 mb-3">
+            SAGIP: One-Tap All-Hazard Emergency Response App
+          </h3>
+          <p class="text-sm text-slate-300 mb-2">
+            <strong class="text-white">Problem Solved:</strong> Delayed emergency reporting and inaccurate incident location sharing during disasters and local emergencies.
+          </p>
+          <p class="text-sm text-slate-300 mb-2">
+            <strong class="text-white">My Role:</strong> System Architecture, UI/UX Prototyping, and Mobile/Dashboard Integration (6-member team).
+          </p>
+          <p class="text-sm text-slate-400 mb-4">
+            <strong class="text-slate-200">Tech Stack:</strong> Jetpack Compose, GPS Location Services, Web Responder Dashboard, Figma
+          </p>
+        </div>
+        <div class="flex gap-4 text-sm font-medium pt-3 border-t border-slate-800">
+          <a href="https://github.com/yourusername/sagip-project" target="_blank" class="text-sky-400 hover:underline">Source Code →</a>
+          <a href="#" target="_blank" class="text-slate-300 hover:text-white">Prototype / Demo →</a>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">UI/UX &amp; System Design</span>
+          <h3 class="text-xl font-bold text-white mt-1 mb-3">
+            LGU Public Information &amp; Document Request Portal
+          </h3>
+          <p class="text-sm text-slate-300 mb-2">
+            <strong class="text-white">Problem Solved:</strong> Long queues and manual tracking for municipal document requests and public announcements.
+          </p>
+          <p class="text-sm text-slate-300 mb-2">
+            <strong class="text-white">My Role:</strong> Lead UI/UX Designer &amp; Frontend Prototyper—created user flows, interactive forms, and citizen/admin views.
+          </p>
+          <p class="text-sm text-slate-400 mb-4">
+            <strong class="text-slate-200">Tech Stack:</strong> Figma, HTML5, CSS3, Responsive Wireframing
+          </p>
+        </div>
+        <div class="flex gap-4 text-sm font-medium pt-3 border-t border-slate-800">
+          <a href="https://github.com/yourusername/lgu-portal" target="_blank" class="text-sky-400 hover:underline">Source Code →</a>
+          <a href="#" target="_blank" class="text-slate-300 hover:text-white">Live Demo →</a>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Web Development (ITEC 106)</span>
+          <h3 class="text-xl font-bold text-white mt-1 mb-3">
+            Student Qualification Evaluation System
+          </h3>
+          <p class="text-sm text-slate-300 mb-2">
+            <strong class="text-white">Problem Solved:</strong> Manual evaluation of student academic eligibility criteria prone to human calculation errors.
+          </p>
+          <p class="text-sm text-slate-300 mb-2">
+            <strong class="text-white">My Role:</strong> Solo Developer—implemented server-side conditional evaluation rules and dynamic result feedback UI.
+          </p>
+          <p class="text-sm text-slate-400 mb-4">
+            <strong class="text-slate-200">Tech Stack:</strong> PHP, HTML5, CSS3
+          </p>
+        </div>
+        <div class="flex gap-4 text-sm font-medium pt-3 border-t border-slate-800">
+          <a href="https://github.com/yourusername/student-qualification-php" target="_blank" class="text-sky-400 hover:underline">Source Code →</a>
+          <a href="#" target="_blank" class="text-slate-300 hover:text-white">Live Demo →</a>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Software Engineering / OOP</span>
+          <h3 class="text-xl font-bold text-white mt-1 mb-3">
+            Food Order Cloning System (Prototype Design Pattern)
+          </h3>
+          <p class="text-sm text-slate-300 mb-2">
+            <strong class="text-white">Problem Solved:</strong> Repetitive object instantiation overhead when creating customizable meal orders with shared base configurations.
+          </p>
+          <p class="text-sm text-slate-300 mb-2">
+            <strong class="text-white">My Role:</strong> Solo Developer—designed and implemented <code class="text-sky-300">FoodPrototype</code> and <code class="text-sky-300">ShawarmaMeal</code> classes in Java.
+          </p>
+          <p class="text-sm text-slate-400 mb-4">
+            <strong class="text-slate-200">Tech Stack:</strong> Java, Object-Oriented Design Patterns, VS Code
+          </p>
+        </div>
+        <div class="flex gap-4 text-sm font-medium pt-3 border-t border-slate-800">
+          <a href="https://github.com/yourusername/java-prototype-pattern" target="_blank" class="text-sky-400 hover:underline">Source Code →</a>
+          <a href="#" target="_blank" class="text-slate-300 hover:text-white">Code Walkthrough →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. Technical Skills Section -->
+  <section id="skills" class="max-w-5xl mx-auto px-4 py-16 border-t border-slate-800">
+    <h2 class="text-3xl font-bold text-white mb-2">Technical Skills</h2>
+    <p class="text-slate-400 mb-10">Categorized tools, languages, and platforms I work with.</p>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <h3 class="text-sky-400 font-semibold mb-3">Languages</h3>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li>HTML5 &amp; CSS3</li>
+          <li>JavaScript (ES6+)</li>
+          <li>PHP</li>
+          <li>Java &amp; Kotlin</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <h3 class="text-sky-400 font-semibold mb-3">Frameworks &amp; UI</h3>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li>Jetpack Compose</li>
+          <li>Tailwind CSS</li>
+          <li>Bootstrap</li>
+          <li>Responsive Web Design</li>
+        </ul>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <h3 class="text-sky-400 font-semibold mb-3">Databases &amp; Backend</h3>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li>MySQL</li>
+          <li>REST API Integration</li>
+          <li>Server-Side Form Processing</li>
+        </ul>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <h3 class="text-sky-400 font-semibold mb-3">Tools &amp; DevOps</h3>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li>Git &amp; GitHub</li>
+          <li>Figma (Wireframing &amp; Prototyping)</li>
+          <li>Visual Studio Code</li>
+          <li>Vercel / GitHub Pages</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Experience & Credentials Section -->
+  <section id="credentials" class="max-w-5xl mx-auto px-4 py-16 border-t border-slate-800">
+    <h2 class="text-3xl font-bold text-white mb-2">Experience &amp; Credentials</h2>
+    <p class="text-slate-400 mb-10">Academic background, relevant coursework, and project milestones.</p>
+
+    <div class="space-y-6">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-2">
+          <h3 class="text-lg font-bold text-white">Bachelor of Science in Information Technology (BSIT)</h3>
+          <span class="text-xs text-sky-400 font-medium">Ongoing</span>
+        </div>
+        <p class="text-sm text-slate-300 mb-2">
+          Relevant Coursework: Web Systems and Technologies (ITEC 106), Integrative Programming &amp; Technologies, 
+          Object-Oriented Programming, Systems Integration and Architecture, Capstone Project Development.
+        </p>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-2">
+          <h3 class="text-lg font-bold text-white">Capstone Research &amp; System Development — Project SAGIP</h3>
+          <span class="text-xs text-sky-400 font-medium">2026</span>
+        </div>
+        <p class="text-sm text-slate-300">
+          Collaborated in a 6-member development team to conceptualize, architect, and defend an all-hazard emergency response 
+          mobile app with real-time GPS tracking and responder dashboard.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Contact Section -->
+  <section id="contact" class="max-w-5xl mx-auto px-4 py-16 border-t border-slate-800">
+    <h2 class="text-3xl font-bold text-white mb-2">Get In Touch</h2>
+    <p class="text-slate-400 mb-8">
+      Open to IT internships, web/mobile development roles, and UI/UX collaborations. Email me directly at 
+      <a href="mailto:gelnino.moleno@example.com" class="text-sky-400 hover:underline">gelnino.moleno@example.com</a> 
+      or send a message below.
+    </p>
+
+    <form id="contact-form" class="max-w-xl space-y-4 bg-slate-900 border border-slate-800 rounded-xl p-6">
+      <div>
+        <label for="name" class="block text-sm font-medium text-slate-300 mb-1">Your Name</label>
+        <input type="text" id="name" required placeholder="Juan Dela Cruz"
+               class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-sky-400 focus:outline-none" />
+      </div>
+      <div>
+        <label for="email" class="block text-sm font-medium text-slate-300 mb-1">Your Email</label>
+        <input type="email" id="email" required placeholder="juan@example.com"
+               class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-sky-400 focus:outline-none" />
+      </div>
+      <div>
+        <label for="message" class="block text-sm font-medium text-slate-300 mb-1">Message</label>
+        <textarea id="message" rows="4" required placeholder="Write your message here..."
+                  class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-white text-sm focus:border-sky-400 focus:outline-none"></textarea>
+      </div>
+      <button type="submit"
+              class="px-5 py-2.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition">
+        Send Message
+      </button>
+      <p id="form-status" class="text-sm text-emerald-400 hidden pt-2">
+        Thank you! Opening your default email client to send the message.
+      </p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-500">
+    &copy; 2026 Gel Niño L. Moleño. Built with HTML &amp; Tailwind CSS.
+  </footer>
+
+  <!-- Minimal JS for Mobile Menu & Functional Mailto Contact Form -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+      formStatus.classList.remove('hidden');
+      window.location.href = `mailto:gelnino.moleno@example.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
